@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="estampa-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FE64A3"/>
+      <stop offset="0.5" stop-color="#FF632B"/>
+      <stop offset="1" stop-color="#FE872D"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#estampa-grad)"/>
+  <path d="M14 22 L22 16 L26 18 Q32 22 38 18 L42 16 L50 22 L46 30 L42 28 L42 48 Q32 52 22 48 L22 28 L18 30 Z" fill="#fff"/>
+  <circle cx="32" cy="36" r="4.5" fill="#0A0A0A"/>
+</svg>
